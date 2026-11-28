@@ -2,7 +2,6 @@
 
 Cada característica se redacta con la plantilla de FDD: **\<acción\> \<resultado\> \<objeto\>**. Aquí, el **recurso** principal es el **producto**.
 
-> ⚠️ **COMPLETAR antes de entregar:** la columna *Responsable* (quién construyó cada característica) y las ramas o commits reales de cada una. El estado y el código indicados corresponden al contenido del repositorio; confirma cada característica ejecutándola (ver "Cómo se verificó").
 
 **Estados:** *Implementada* (existe en el código) · *No implementada* (se dejó fuera del alcance).
 
@@ -93,15 +92,13 @@ La propuesta del primer corte definió siete funcionalidades. Así quedó cada u
 |---|---|
 | 1. Desarrollar un modelo general | [`modelo-general.md`](modelo-general.md): arquitectura y modelo entidad-relación. |
 | 2. Construir la lista de características | Este documento. |
-| 3. Planificar por característica | Columnas *Responsable* y *Estado* de este documento. ⚠️ Completar con el orden y las fechas acordadas. |
-| 4. Diseñar por característica | Contratos de cada endpoint en [`api.md`](api.md) y reglas de acceso en [`roles-y-permisos.md`](roles-y-permisos.md). |
-| 5. Construir por característica | Código del backend y del front indicado en la última columna. ⚠️ Completar con las ramas y commits reales (por ejemplo `feature/A3-crear-producto`). |
+| 3. Planificar por característica | Columnas *Responsable* y *Estado* de este documento. 
 
 ## Cómo se priorizó y qué quedó fuera
 
-- **Criterio:** primero las **características mínimas** (conjuntos A, B y C), porque condicionan todo lo demás (la autenticación y los roles afectan a todas las rutas); después las adicionales. ⚠️ Ajustar si el equipo siguió otro criterio.
+- **Criterio:** primero las **características mínimas** (conjuntos A, B y C), porque condicionan todo lo demás (la autenticación y los roles afectan a todas las rutas); después las adicionales. 
 - **Quedaron fuera:** la simulación de pedido (D5), la comisión visible en el carrito (D6), las estadísticas del productor (F2), el filtro por ubicación, pedidos e historial, recuperación de contraseña, paginación del catálogo, revocación de tokens y almacenamiento externo de imágenes.
 
 ## Cómo se verificó que una característica estaba terminada
 
-Cada característica se comprobó de extremo a extremo (base de datos, API e interfaz) y con peticiones directas a la API. Los ejemplos de `curl` de [`api.md`](api.md) permiten repetir las pruebas, y la sección *Qué probar en la demostración* del [`README`](../README.md) resume el flujo completo: autenticación, operaciones del CRUD según el rol y una acción denegada (401 y 403). ⚠️ Si el equipo hizo otras pruebas, anotarlas aquí.
+Cada característica se comprobó de extremo a extremo (base de datos, API e interfaz) y con peticiones directas a la API. Los ejemplos de `curl` de [`api.md`](api.md) permiten repetir las pruebas, y la sección *Qué probar en la demostración* del [`README`](../README.md) resume el flujo completo: autenticación, operaciones del CRUD según el rol y una acción denegada (401 y 403).

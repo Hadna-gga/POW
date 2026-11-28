@@ -43,7 +43,7 @@
             img.className = "imagen-real";
             contenedor.appendChild(img);
         } else {
-            // NUEVO: sin foto, el emoji es decorativo y se oculta a los lectores de pantalla
+            //sin foto, el emoji es decorativo y se oculta a los lectores de pantalla
             contenedor.setAttribute("aria-hidden", "true");
             contenedor.textContent = datosCategoria(producto && producto.categoria).icono;
         }

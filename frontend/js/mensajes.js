@@ -153,7 +153,7 @@
         } catch (error) { /* sin almacenamiento: se ignora */ }
     });
 
-    // ===== NUEVO: botón de alto contraste (1.4.3 Contraste) =====
+    //  botón de alto contraste 
     var CLAVE_CONTRASTE = "altoContraste";
 
     function leerContraste() {

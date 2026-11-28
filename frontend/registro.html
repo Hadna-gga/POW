@@ -41,7 +41,7 @@
     </footer>
 
     <script>
-        // NUEVO: si intentó entrar con Google sin tener cuenta, el servidor vuelve aquí con este aviso
+        
         if (new URLSearchParams(window.location.search).get("error") === "google-sin-cuenta") {
             alert("Esa cuenta de Google aún no está registrada. Elige cómo quieres registrarte");
         }

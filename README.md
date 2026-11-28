@@ -6,13 +6,13 @@ Proyecto final del curso **Programación Web (Grupo POW03)**: sitio web con **AP
 
 ## Integrantes y roles
 
-> ⚠️ **Confirmar antes de entregar:** los nombres vienen de la propuesta del primer corte; el rol de cada uno es el que se había planeado allí. Ajústalo a lo que realmente hizo cada integrante. (Todos deben conocer todo el sistema: en la sustentación se pregunta por cualquier parte.)
+
 
 | Integrante | Rol en el proyecto (según la propuesta) |
 |---|---|
-| Hadna García Alarcón | Carrito de compras y comisión solidaria (confirmar) |
-| Kevin Andrés Puentes Mera | Registro, inicio de sesión y estructura del panel del productor (confirmar) |
-| Miguel Ossa | Panel de inventario y estadísticas del productor (confirmar) |
+| Hadna García Alarcón | Frontend, diseño, interfaces, navegación, interacción con el usuario y comunicación con la API.  |
+| Kevin Andrés Puentes Mera | Backend, registro, inicio de sesión, autenticación JWT, autorización por roles y seguridad.  |
+| Miguel Ossa | Backend, API REST, base de datos, CRUD de productos, inventario, carrito de compras y funcionamiento de la lógica del negocio.  |
 
 ## Tecnologías
 
@@ -181,9 +181,6 @@ Detalle completo en [`docs/roles-y-permisos.md`](docs/roles-y-permisos.md) y [`d
 | [`docs/roles-y-permisos.md`](docs/roles-y-permisos.md) | Matriz de roles por operación y dónde se aplica en el código. |
 | [`docs/api.md`](docs/api.md) | Endpoints con método, ruta, autenticación, roles y ejemplos. |
 
-## Flujo de trabajo en Git
-
-> ⚠️ **Ajustar a lo que realmente hicieron el equipo.** Convención prevista: una rama por característica (por ejemplo `feature/A3-crear-producto`), commits descriptivos de cada integrante, *pull requests* revisados por otro integrante, y la etiqueta `v1.0` para la versión entregada.
 
 ## Limitaciones conocidas
 
